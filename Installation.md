@@ -2,14 +2,14 @@ Installation of BackgroundMusic is pretty simple but can be a little tricky if t
 
 ## Installation via Terminal
 
-1. To begin, download the .zip folder from the Code page of [BackgroundMusic](https://github.com/kyleneideck/BackgroundMusic.git) 
++ To begin, download the .zip folder from the Code page of [BackgroundMusic](https://github.com/kyleneideck/BackgroundMusic.git) 
 ![Download Location](http://i728.photobucket.com/albums/ww283/BPPPhoto/DL%20Location.png)
 
-2. Unzip the file and open the folder.  
++ Unzip the file and open the folder.  
 
-3. Open Terminal.app (found in the Mac Utilities Folder at /Applications/Utilities)
++ Open Terminal.app (found in the Mac Utilities Folder at /Applications/Utilities)
 
-4. In Terminal, type the path to the folder you have just unzipped and hit return (this may be in your downloads folder, if so, the path should be as follows):
++ In Terminal, type the path to the folder you have just unzipped and hit return (this may be in your downloads folder, if so, the path should be as follows):
 
 `cd /Users/YourHomeFolderName/Downloads/BackgroundMusic-master`
 
@@ -32,20 +32,22 @@ This install requires that you have XCode installed on your computer and the dev
 > It looks like you have Xcode installed to
 > /Applications/Xcode.app
 
-If you have XCode installed (in the example above, the last few lines note that you do or not), you will need to open a new terminal window (Type Command+N to open a new window) and then type: 
++ If you have XCode installed (in the example above, the last few lines note that you do or not), you will need to open a new terminal window (Type Command+N to open a new window) and then type: 
 
 `xcode-select --install` 
 
-You will be able to download the tools. This may take a few minutes. After this install is done, you can return to your other Terminal window and type the following command and hit return:
++ You will be able to download the tools using this command. This may take a few minutes. 
+
++ After this install is done, you can return to your other Terminal window and type the following command and hit return:
 
 `./build_and_install.sh` 
 
-Then type **y** to accept and continue. You may also be prompted for your password, enter it and hit return.
++ Then type **y** to accept and continue. You may also be prompted for your password, enter it and hit return.
 
 **To download XCode, search for it in the Mac App Store, or download it [here](https://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12).**
 ***
 
-**At this time the script will run and you will see its progress in the Terminal window. When "Done." is displayed, it should fully function.**
++ **At this time the script will run and you will see its progress in the Terminal window. When "Done." is displayed, it should fully function.**
 
 ### killall coreaudioid
 
