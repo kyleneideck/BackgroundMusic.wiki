@@ -42,10 +42,10 @@ You will be able to download the tools. This may take a few minutes. After this 
 
 Then type **y** to accept and continue. You may also be prompted for your password, enter it and hit return.
 
-**To download XCode, search for it in the Mac App Store, or download it here: https://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12**
+**To download XCode, search for it in the Mac App Store, or download it [here](https://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12).**
 ***
 
-**At this time the script will run and you will see its progress in the Terminal window. When "Done." is displayed, it should fully function. **
+**At this time the script will run and you will see its progress in the Terminal window. When "Done." is displayed, it should fully function.**
 
 ### killall coreaudioid
 
