@@ -15,11 +15,11 @@ Installation of BackgroundMusic is pretty simple but can be a little tricky if t
 
 _The "**YourHomeFolderName**" must be replaced with your own home folder name! You can find this by navigating to /Users and looking for the name with a house icon next to it (likely your own name!)_
 
-1. Type the following command and then hit return:
++ Type the following command and then hit return:
 
 `./build_and_install.sh`
 
-1. You will be prompted to continue, type `y` and then hit return. You may also be prompted for your password. Enter it and hit return. 
++ You will be prompted to continue, type `y` and then hit return. You may also be prompted for your password. Enter it and hit return. 
 
 ***
 #### AT THIS TIME YOU MAY BE PROMPTED WITH AN ERROR
