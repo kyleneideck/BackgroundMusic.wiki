@@ -10,7 +10,9 @@ Installation of BackgroundMusic is pretty simple but can be a little tricky if t
 3. Open Terminal.app (found in the Mac Utilities Folder at /Applications/Utilities)
 
 4. In Terminal, type the path to the folder you have just unzipped and hit return (this may be in your downloads folder, if so, the path should be as follows):
-`cd /Users/**YourHomeFolderName**/Downloads/BackgroundMusic-master`
+`cd /Users/YourHomeFolderName/Downloads/BackgroundMusic-master`
+
+The "YourHomeFolderName" must be replaced with your own home folder name. You can find this by navigating to /Users and looking for the name with a house icon next to it (likely your own name!)
 
 5. Type the following command and then hit return:
 `./build_and_install.sh`
