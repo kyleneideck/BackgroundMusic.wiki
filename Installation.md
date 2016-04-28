@@ -3,7 +3,7 @@ Installation of BackgroundMusic is pretty simple but can be a little tricky if t
 ## Installation via Terminal
 
 1. To begin, download the .zip folder from the Code page of [BackgroundMusic](https://github.com/kyleneideck/BackgroundMusic.git) 
-![](http://i728.photobucket.com/albums/ww283/BPPPhoto/DL%20Location.png)
+![Download Location](http://i728.photobucket.com/albums/ww283/BPPPhoto/DL%20Location.png)
 
 2. Unzip the file and open the folder.  
 
@@ -31,9 +31,12 @@ This install requires that you have XCode installed on your computer and the dev
 If you have XCode installed (in the example above, the last few lines note that you do or not), you will need to open a new terminal window (Type Command+N to open a new window) and then type: 
 
 `xcode-select --install` 
+
 You will be able to download the tools. This may take a few minutes. After this install is done, you can return to your other Terminal window and type the following command and hit return:
+
 `./build_and_install.sh` 
-Then type y to accept and continue. You may also be prompted for your password, enter it and hit return.
+
+Then type **y** to accept and continue. You may also be prompted for your password, enter it and hit return.
 
 **To download XCode, search for it in the Mac App Store, or download it here: https://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12**
 ***
@@ -42,7 +45,6 @@ Then type y to accept and continue. You may also be prompted for your password, 
 
 ## Audio Reset
 
-At times the install may require one additional command to be used if it does not work immediately. Simply type the following command and hit enter:
-`sudo killall coreaudiod`
+At times the install may require one additional command to be used if it does not work immediately. Simply type the following command and hit enter: `sudo killall coreaudiod`
 
 After this, launch BackgroundMusic from your Applications folder, and you're ready to go! 
