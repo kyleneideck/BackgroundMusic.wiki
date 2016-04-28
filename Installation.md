@@ -10,11 +10,13 @@ Installation of BackgroundMusic is pretty simple but can be a little tricky if t
 3. Open Terminal.app (found in the Mac Utilities Folder at /Applications/Utilities)
 
 4. In Terminal, type the path to the folder you have just unzipped and hit return (this may be in your downloads folder, if so, the path should be as follows):
+
 `cd /Users/YourHomeFolderName/Downloads/BackgroundMusic-master`
 
 The "YourHomeFolderName" must be replaced with your own home folder name. You can find this by navigating to /Users and looking for the name with a house icon next to it (likely your own name!)
 
 5. Type the following command and then hit return:
+
 `./build_and_install.sh`
 
 6. You will be prompted to continue, type `y` and then hit return. You may also be prompted for your password. Enter it and hit return. 
@@ -43,9 +45,9 @@ Then type **y** to accept and continue. You may also be prompted for your passwo
 **To download XCode, search for it in the Mac App Store, or download it here: https://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12**
 ***
 
-* At this time the script will run and you will see its progress in the Terminal window. When "Done." is displayed, it should fully function. 
+**At this time the script will run and you will see its progress in the Terminal window. When "Done." is displayed, it should fully function. **
 
-## Audio Reset
+### killall coreaudioid
 
 At times the install may require one additional command to be used if it does not work immediately. Simply type the following command and hit enter: `sudo killall coreaudiod`
 
