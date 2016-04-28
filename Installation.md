@@ -18,7 +18,7 @@ Installation of BackgroundMusic is pretty simple but can be a little tricky if t
 6. You will be prompted to continue, type `y` and then hit return. You may also be prompted for your password. Enter it and hit return. 
 
 ***
-### AT THIS TIME YOU MAY BE PROMPTED WITH AN ERROR
+#### AT THIS TIME YOU MAY BE PROMPTED WITH AN ERROR
 This install requires that you have XCode installed on your computer and the developer tools downloaded. The error may look like this: 
 > ERROR: The Xcode Command Line Tools don't seem to be installed on your system.
 > If you have Xcode installed, you should be able to install them with
@@ -34,6 +34,8 @@ If you have XCode installed (in the example above, the last few lines note that 
 You will be able to download the tools. This may take a few minutes. After this install is done, you can return to your other Terminal window and type the following command and hit return:
 `./build_and_install.sh` 
 Then type y to accept and continue. You may also be prompted for your password, enter it and hit return.
+
+**To download XCode, search for it in the Mac App Store, or download it here: https://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12**
 ***
 
 7. At this time the script will run and you will see its progress in the Terminal window. When "Done." is displayed, it should fully function. 
