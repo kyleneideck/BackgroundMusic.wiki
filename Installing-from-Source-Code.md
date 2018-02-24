@@ -1,13 +1,14 @@
-Installation of Background Music is pretty simple but can be a little tricky if this is your first time.
+Building and installing Background Music from source is pretty simple but can be a little tricky if this is your first time. If you just want to install the latest version, you might want to check for a recent [snapshot release](https://github.com/kyleneideck/BackgroundMusic/releases) first.
 
 Please bear in mind that Background Music is in the very early stages of its development and has a lot of bugs. It hasn't been thoroughly tested yet and shouldn't be used for anything important.
 
 In the unlikely event that it breaks something on your computer, please [create an issue](https://github.com/kyleneideck/BackgroundMusic/issues/new).
 
-## Installation via Terminal
+## Installation
 
 + To begin, download the .zip folder from the Code page of [Background Music](https://github.com/kyleneideck/BackgroundMusic.git).
-![Download Location](http://i728.photobucket.com/albums/ww283/BPPPhoto/DL%20Location.png)
+
+<p align="center"><img width="75%" height="75%" alt="Download Location" src="https://i.imgur.com/Bi8jx6I.png"/></p>
 
 + Unzip the file and open the folder.  
 
