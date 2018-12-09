@@ -1,6 +1,6 @@
 If you're having a problem with Background Music that the developers can't reproduce, it can be helpful to get debug-level logs (more detailed log messages) and attach them to your [issue](https://github.com/kyleneideck/BackgroundMusic/issues).
 
-You can't turn on debug logging in normal builds of Background Music yet. We're still working on that, but in the meantime you can install a debug build. The most recent debug build is currently [0.2.0-DEBUG-5f31f54](https://github.com/kyleneideck/BackgroundMusic/releases/tag/0.2.0-DEBUG-5f31f54), but you may want to check the [Releases](https://github.com/kyleneideck/BackgroundMusic/releases) page to see if there's a newer one.
+You can't turn on debug logging in normal builds of Background Music yet. We're still working on that, but in the meantime you can install a debug build. The most recent debug build is currently [0.2.0-DEBUG-b3b4482](https://github.com/kyleneideck/BackgroundMusic/releases/tag/0.2.0-DEBUG-b3b4482), but you may want to check the [Releases](https://github.com/kyleneideck/BackgroundMusic/releases) page to see if there's a newer one.
 
 After you've installed a debug build, open `/Applications/Utilities/Console.app` and search for messages from the `Background Music` and `coreaudiod` processes:
 
