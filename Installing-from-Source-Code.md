@@ -56,6 +56,6 @@ This install requires that you have Xcode installed on your computer and the Com
 
 ### killall coreaudiod
 
-At times the install may require one additional command to be used if it does not work immediately. Simply type the following command and hit enter: `sudo killall coreaudiod`. Then open the Sound panel in System Preferences, go to the Output tab and change your audio device at least once, leaving it set to the device you want to use. (This will be something like "Built-in Audio", "Internal Speakers" or "Headphones" for most people.)
+At times the install may require one additional command to be used if it does not work immediately. Simply type the following command and hit enter: `sudo launchctl kickstart -kp system/com.apple.audio.coreaudiod || sudo killall coreaudiod`. Then open the Sound panel in System Preferences, go to the Output tab and change your audio device at least once, leaving it set to the device you want to use. (This will be something like "Built-in Audio", "Internal Speakers" or "Headphones" for most people.)
 
 After this, launch Background Music from your Applications folder, and you're ready to go!
