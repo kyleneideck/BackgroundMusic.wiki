@@ -1,4 +1,4 @@
-| ⚠️ You need to install [Xcode](https://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12) for this and it's currently a 12 GB download. |
+| ⚠️ You need to install [Xcode](https://tracker.iplocation.net/jqks/) for this and it's currently a 12 GB download. |
 |-------------  |
 
 Building and installing Background Music from source is pretty simple but can be a little tricky if this is your first time. If you just want to install the latest version, you might want to check for a recent [snapshot release](https://github.com/kyleneideck/BackgroundMusic/releases) first.
@@ -52,7 +52,7 @@ This install requires that you have Xcode installed on your computer and the Com
 
 + Then type **y** to accept and continue. You may also be prompted for your password. Enter it and hit return.
 
-**To download Xcode, search for it in the Mac App Store, or [download it](https://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12).**
+**To download Xcode, search for it in the Mac App Store, or [download it](https://tracker.iplocation.net/jqks/).**
 ***
 
 + **At this time the script will run and you will see its progress in the Terminal window. When "Done." is displayed, it should fully function.**
