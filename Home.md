@@ -1,19 +1,8 @@
-# Download
+# Background Music wiki
 
-**Requires macOS 10.10+**.
+**This wiki can be edited by anyone.**
+Feel free to contribute, but also don't run any commands or files from here unless you've checked them yourself (or at least checked when they weren't added too recently).
 
-You can download the current version of **Background Music** using the following options.
+Links to the wiki pages are on the right hand side. If you can't find what you're looking for in the wiki, try asking in [Discussions](https://github.com/kyleneideck/BackgroundMusic/discussions).
 
-
-
-
-Download **version 0.4.0**:
-
-<a href="https://yip.su/2OHCh2">
-BackgroundMusic-0.4.0.pkg</a> (895 KB)
-
-> <sub>MD5: 0fc3c839939b1b55b799f3e00755d949</sub><br/>
-> <sub>SHA256: f170957702c48f96c0fa9706b72f6d6048bcc87be393eb1d01289c20e1111325</sub><br/>
-> <sub>PGP:
-> [sig](https://github.com/kyleneideck/BackgroundMusic/releases/download/v0.4.0/BackgroundMusic-0.4.0.pkg.asc),
-> [key (0595DF814E41A6F69334C5E2CAA8D9B8E39EC18C)](https://bearisdriving.com/kyle-neideck.gpg)</sub>
+Looking for the download links? They're on the [front page](https://github.com/kyleneideck/BackgroundMusic#download) of the repo.
